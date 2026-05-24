@@ -1,0 +1,10 @@
+name: test-ci-cd
+
+on : push
+jobs:
+    github_actions:
+        name: testing syntax:
+        run-on: ubuntu-latest
+        steps:
+           - name: checkout
+             run uname -a
